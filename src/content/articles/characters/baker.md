@@ -45,9 +45,11 @@ factGroups:
         - "; "
         - - Empire Peasants
           - /empire-peasants
-        - " when they "
-        - - hold Sho-Battai
+        - " for spawns in "
+        - - Empire Peasants-controlled Sho-Battai
           - /sho-battai/empire-peasants
+        - - "[1]"
+          - "#cite_note-1"
       - - Gender
         - 50% female
   - heading: Technical Info
@@ -299,3 +301,7 @@ _This character spawns with no weapons._
 #### Footwear
 
 <table class="wikitable sortable"><tbody><tr><th colspan="2">Name</th><th>Chance</th></tr><tr><td></td><td><a href="/wooden-sandals">Wooden Sandals</a></td><td>100%</td></tr></tbody></table>
+
+## References
+
+<ol class="references"><li id="cite_note-1"><span class="reference-text">From the squads that place this character in the game data of vanilla Kenshi 1.0.68. Bakeries were saved as United Cities in the checked saves from the original game. The Empire Peasants spawn in Empire Peasants-controlled Sho-Battai, a world-state version of the town, comes from the data and did not occur in those saves. Script, record IDs and save check: <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://github.com/teppuM/kenshi-test-data/tree/f4857c2/character-factions">kenshi-test-data</a>. Retrieved December 1, 2026.</span></li></ol>

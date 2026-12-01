@@ -20,10 +20,12 @@ factGroups:
         - "; "
         - - Kral's Chosen
           - /krals-chosen
-        - " when they "
-        - - hold Squin
+        - " for spawns in "
+        - - Kral's Chosen-controlled Squin
           - /squin/krals-chosen
-        - " (until recruited)"
+        - " (both until recruited)"
+        - - "[1]"
+          - "#cite_note-1"
       - - Gender
         - male
   - heading: Items
@@ -85,3 +87,7 @@ Stats randomize by 3
 
 _The Statistics here are taken from [FCS](/forgotten-construction-set).  
 Skills will be multiplied by the racial multiplier. Players should also be aware that non-player characters also level up while fighting._
+
+## References
+
+<ol class="references"><li id="cite_note-1"><span class="reference-text">From the squads that place this character in the game data of vanilla Kenshi 1.0.68. His squad was saved as Shek Kingdom in the checked saves from the original game. The Kral's Chosen spawn in Kral's Chosen-controlled Squin, a world-state version of the town, comes from the data and did not occur in those saves. Script, record IDs and save check: <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://github.com/teppuM/kenshi-test-data/tree/f4857c2/character-factions">kenshi-test-data</a>. Retrieved December 1, 2026.</span></li></ol>
