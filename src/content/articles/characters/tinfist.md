@@ -17,6 +17,9 @@ factGroups:
       - - Race
         - - Skeleton
           - /skeleton
+      - - Faction
+        - - Anti-Slavers
+          - /anti-slavers
   - heading: Items
     rows:
       - - Armour

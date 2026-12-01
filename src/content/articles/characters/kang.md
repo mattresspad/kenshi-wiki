@@ -14,6 +14,16 @@ factGroups:
       - - Race
         - - Shek
           - /shek
+      - - Faction
+        - - Shek Kingdom
+          - /shek-kingdom
+        - "; "
+        - - Kral's Chosen
+          - /krals-chosen
+        - " when they "
+        - - hold Squin
+          - /squin/krals-chosen
+        - " (until recruited)"
       - - Gender
         - male
   - heading: Items

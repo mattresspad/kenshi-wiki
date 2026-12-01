@@ -15,6 +15,9 @@ factGroups:
       - - Subrace
         - - Greenlander
           - /greenlander
+      - - Faction
+        - - Bounty Hunters
+          - /bounty-hunters
       - - Gender
         - 50% female
   - heading: Technical Info

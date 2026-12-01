@@ -39,6 +39,15 @@ factGroups:
         - ", "
         - - Skeleton
           - /skeleton-race
+      - - Faction
+        - - United Cities
+          - /united-cities
+        - "; "
+        - - Empire Peasants
+          - /empire-peasants
+        - " when they "
+        - - hold Sho-Battai
+          - /sho-battai/empire-peasants
       - - Gender
         - 50% female
   - heading: Technical Info

@@ -39,6 +39,18 @@ factGroups:
         - ", "
         - - Skeleton (Race)
           - /skeleton-race
+      - - Faction
+        - - Tech Hunters
+          - /tech-hunters
+        - "; "
+        - - Anti-Slavers
+          - /anti-slavers
+        - " in "
+        - - Spring
+          - /spring
+        - " and "
+        - - The Free City
+          - /the-free-city
       - - Gender
         - 45% female chance
   - heading: Items

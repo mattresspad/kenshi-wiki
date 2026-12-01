@@ -17,6 +17,10 @@ factGroups:
       - - Subrace
         - - Greenlander
           - /greenlander
+      - - Faction
+        - - Drifters
+          - /drifters
+        - " (until recruited)"
       - - Gender
         - Male
   - heading: Items
