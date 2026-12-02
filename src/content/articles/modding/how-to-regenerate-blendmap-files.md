@@ -10,6 +10,12 @@ categories:
 layout: modding
 ---
 
+## Browser alternative: Kenshi Biome Map Editor
+
+If you do not want to install Visual Studio 2010 and Windows Software Development Kit 7.1 to run the legacy BiomeSplitter executable below, the open-source [Kenshi Biome Map Editor](https://teppum.github.io/kenshi-biome-editor/) ([source repository](https://github.com/teppuM/kenshi-biome-editor)) runs locally in a web browser with no installation required.
+
+It reads biome and region definitions directly from your Kenshi installation (including extra `.mod` files), lets you paint `biomemap.png` and `areasmap.tga` or import images painted in another editor, checks the five-biome-per-cell limit across the 32-by-32 cell grid, generates unused index colors for custom biomes, and compiles `blendinfo.dat`, `blendMap.png`, `biomemap.png`, `areasmap.tga`, and `RE_Kenshi.json` into a ready-to-use mod folder or archive. Exported mods work in original Kenshi with RE_Kenshi and in [MeitouClient](https://meitou.kenshi.wiki). An [interactive walkthrough](https://teppum.github.io/kenshi-biome-editor/#guide) is built into the page.
+
 ## **How to edit biomes with BiomeSplitter**
 
 This guide was compiled by Skyattraction, curated by Cattrina.
