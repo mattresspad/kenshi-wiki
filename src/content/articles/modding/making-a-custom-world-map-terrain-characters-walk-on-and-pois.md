@@ -14,6 +14,10 @@ This article is a work in progress and is subjected to change.
 
 See also: [this conversation in Lo-Fi forums](https://www.lofigames.com/phpBB3/viewtopic.php?f=11&t=15093&p=67933) and this [How to regenerate blendmap files](/how-to-regenerate-blendmap-files)
 
+## Companion desktop tool: Kenshi World Map Tool
+
+For replacing Kenshi's 16385 x 16385 16-bit terrain heightmap (`fullmap.tif`) and clearing vanilla placed buildings (453 `.zone` files), road records (`leveldata.level`), road paint (`new_overlay.*.png`), map features (`features.dat`), placed fog volumes (`fogfeatures.dat`), and optionally town placements (`leveldata.level`) into a clean-slate mod folder, the open-source [Kenshi World Map Tool](https://github.com/teppuM/kenshi-world-map-tool) ([Windows download](https://github.com/teppuM/kenshi-world-map-tool/releases/tag/v1.0.1)) handles all of those steps in one local utility. All steps have been tested live on [MeitouClient](https://meitou.kenshi.wiki) 0.24.3, and all steps except clearing vanilla town placements (which requires a custom start position or town) have been tested live on original Kenshi 1.0.65 with RE_Kenshi 0.3.5. For painting biomes and weather regions, see [How to regenerate blendmap files](/how-to-regenerate-blendmap-files).
+
 ## What making a custom world map entails
 
 by BoronGorax on Steam forums: [https://steamcommunity.com/app/233860/discussions/3/4203492762831234144/](https://steamcommunity.com/app/233860/discussions/3/4203492762831234144/)
