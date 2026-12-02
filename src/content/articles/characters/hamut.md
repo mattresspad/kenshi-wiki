@@ -21,8 +21,7 @@ factGroups:
         - - Drifters
           - /drifters
         - " (until recruited)"
-        - - "[1]"
-          - "#cite_note-1"
+        - cite: "1"
       - - Gender
         - Male
   - heading: Items
@@ -167,4 +166,4 @@ Miu: We'll take them down one day, Hamut. You and me, together.
 
 ## References
 
-<ol class="references"><li id="cite_note-1"><span class="reference-text">From the squads that place this character in the game data of vanilla Kenshi 1.0.68. His squad was saved as Drifters in the checked saves from the original game. Script, record IDs and save check: <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://github.com/teppuM/kenshi-test-data/tree/f4857c2/character-factions">kenshi-test-data</a>. Retrieved December 1, 2026.</span></li></ol>
+<ol class="references"><li id="cite_note-1"><span class="mw-cite-backlink"><a href="#cite_ref-1">↑</a></span> <span class="reference-text">From the squads that place this character in the game data of vanilla Kenshi 1.0.68. His squad was saved as Drifters in the checked saves from the original game. Script, record IDs and save check: <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://github.com/teppuM/kenshi-test-data/tree/f4857c2/character-factions">kenshi-test-data</a>. Retrieved December 1, 2026.</span></li></ol>
