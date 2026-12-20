@@ -63,7 +63,7 @@ export function reportGaps(atlas,articleReviews={}) {
   const resolutionHistory=existsSync(closureFile)?JSON.parse(readFileSync(closureFile)).records:[];
   const coverage=effectiveSnapshot.articles.map(a=>({
     id:a.id,path:a.path,sourceFile:a.sourceFile,sourceRevision:a.sourceRevision,
-    sourceSha256:sourcePages.get(a.id).sourceSha256,automatedSourceAudit:'complete',
+    sourceSha256:sourcePages.get(a.id)?.sourceSha256??null,automatedSourceAudit:'complete',
     transferred:!!atlas.byId.get(a.id).filePath,
     formatChecked:formattedIds.has(a.id)||!!articleReviews[a.id]?.formatCheck,
     existenceContentOrganizationReview:articleReviews[a.id]?.editorialReview?'recorded':'pending',
