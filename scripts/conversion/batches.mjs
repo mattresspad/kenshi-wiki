@@ -7,7 +7,7 @@ import moddingRoster from '../../conversion/modding/roster.json' with {type:'jso
 import moddingCheckpoint from '../../conversion/modding/checkpoint.json' with {type:'json'};
 import pr44Roster from '../../conversion/pr44/roster.json' with {type:'json'};
 import pr44Checkpoint from '../../conversion/pr44/checkpoint.json' with {type:'json'};
-import {snapshot, effectiveSnapshot, policy, categoryPath} from '../../src/lib/catalog.mjs';
+import {snapshot, effectiveSnapshot, additions, policy, categoryPath} from '../../src/lib/catalog.mjs';
 import geographyRoster from '../../conversion/geography/roster.json' with {type:'json'};
 import geographyCheckpoint from '../../conversion/geography/checkpoint.json' with {type:'json'};
 import factionRoster from '../../conversion/factions/roster.json' with {type:'json'};
@@ -62,7 +62,7 @@ export function selectedIds(family) {
   return new Set(roster.batches.slice(0, checkpoint.included).flatMap(batch => batch.ids));
 }
 export const initialIds = geographyRoster.previouslyTransferred;
-export const expectedIds = new Set([...initialIds, ...Object.keys(families).flatMap(name => [...selectedIds(name)])]);
+export const expectedIds = new Set([...initialIds, ...additions.articles.map(a => a.id), ...Object.keys(families).flatMap(name => [...selectedIds(name)])]);
 export function expectedRoutes() {
   return new Set([...activeUtilityPaths,'/pages-needing-work','/', ...policy.reviewedCategories.map(categoryPath), ...policy.reviewedPortals,
     ...effectiveSnapshot.articles.filter(article => expectedIds.has(article.id)).map(article => article.path)]);
