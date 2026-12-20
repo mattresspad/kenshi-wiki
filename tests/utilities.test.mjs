@@ -34,14 +34,14 @@ test('final local destinations, search scope and random exclusions use registere
 
 test('original guidance is additive, searchable and excluded from article identities and random navigation',()=>{
  const atlas=buildCatalog(articleFiles()),path='/copyright-and-permissions';
- assert.equal(atlas.byId.size,2185);
+ assert.equal(atlas.byId.size,2186);
  assert.equal(atlas.categories.size,198);
- assert.equal([...atlas.categories.values()].reduce((n,c)=>n+c.members.length,0),4120);
+ assert.equal([...atlas.categories.values()].reduce((n,c)=>n+c.members.length,0),4124);
  assert.ok(!snapshot.utilities.includes(path));
  assert.ok(atlas.local.has(path));
  assert.deepEqual(searchCandidates(atlas).filter(([,p])=>p===path),[['Copyright and permissions',path]]);
  assert.ok(!randomPaths(atlas).includes(path));
- assert.equal(atlas.searchTitles.length,2191+originalUtilities.length);
+ assert.equal(atlas.searchTitles.length,2192+originalUtilities.length);
  const collision=structuredClone(snapshot);collision.articles[0].path=path;
  assert.throws(()=>buildCatalog([],collision),/duplicate/i);
  const aliasCollision=structuredClone(snapshot);aliasCollision.redirects.push({from:path,to:'/catun',status:301});

@@ -43,6 +43,10 @@
         {
           "id": "modding/meitou/make-a-saddle-pack",
           "description": "Fit a saddle to the Wandering Trader’s Pack Bull, then hand another player your four-file mod."
+        },
+        {
+          "id": "modding/meitou/live-terraforming",
+          "description": "Reshape terrain height, ground paint, biomes, and map areas at run time in a MeitouClient code mod."
         }
       ]
     },

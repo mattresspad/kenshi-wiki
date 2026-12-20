@@ -28,6 +28,24 @@
         "adaptation": "FreshWiki version-qualified adaptation; source inspection, not an in-game test.",
         "matrix": "/notices/code-mod-hooks-evidence.json"
       }
+    },
+    {
+      "id": "modding/meitou/live-terraforming",
+      "path": "/modding/meitou/live-terraforming",
+      "title": "Live terraforming in Meitou",
+      "source": "original",
+      "categories": [
+        "Modding",
+        "Modding Guide",
+        "World map",
+        "Biome"
+      ],
+      "sourceFile": "src/content/wiki/modding/meitou/live-terraforming.md",
+      "sourceRevision": "1c4ffbadba8ec3bce585670192f65520db197f6d",
+      "historyRevision": "1c4ffbadba8ec3bce585670192f65520db197f6d",
+      "originalCommit": "1c4ffbadba8ec3bce585670192f65520db197f6d",
+      "credit": "teppuM",
+      "license": "4.0"
     }
   ]
 }
