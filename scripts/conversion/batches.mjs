@@ -62,7 +62,7 @@ export function selectedIds(family) {
   return new Set(roster.batches.slice(0, checkpoint.included).flatMap(batch => batch.ids));
 }
 export const initialIds = geographyRoster.previouslyTransferred;
-export const expectedIds = new Set([...initialIds, ...additions.articles.map(a => a.id), ...Object.keys(families).flatMap(name => [...selectedIds(name)])]);
+export const expectedIds = new Set([...initialIds, ...(moddingCheckpoint.included > 0 ? additions.articles.map(a => a.id) : []), ...Object.keys(families).flatMap(name => [...selectedIds(name)])]);
 export function expectedRoutes() {
   return new Set([...activeUtilityPaths,'/pages-needing-work','/', ...policy.reviewedCategories.map(categoryPath), ...policy.reviewedPortals,
     ...effectiveSnapshot.articles.filter(article => expectedIds.has(article.id)).map(article => article.path)]);
